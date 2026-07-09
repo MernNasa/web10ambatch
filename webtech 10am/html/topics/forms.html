@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1><u><mark><em>HTML Forms</em></mark></u></h1></center>
+
+    <form >
+        <fieldset>
+            <legend>Register Form</legend>
+            <label for="">
+          Name:  <input type="text">
+        </label>
+        <br>
+        <br>
+        <label for="">
+            Age: <input type="number">
+        </label>
+        <br>
+        <br>
+        <label for="">
+            Email : <input type="email">
+        </label>
+
+        <br><br>
+        <label for="">
+           DOB: <input type="date">
+        </label>
+        <br><br>
+        <label for="">
+            Gender : <input type="radio" name="gender"> Male
+                     <input type="radio" name="gender"> Female
+                     <input type="radio" name="gender"> others
+        </label>
+        <br>
+        <br>
+        <label for="">
+            Password: <input type="password">
+        </label>
+        <br>
+        <br>
+        <label for="">
+            Skills: 
+            <input type="checkbox"> Java
+            <input type="checkbox"> Javascript
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> Python
+            <input type="checkbox"> JDBC
+            <input type="checkbox"> Django
+            <input type="checkbox"> Node js
+        </label>
+        <br><br>
+        <label for="">
+            Select Degree : 
+
+            <select >
+                <option value="">select degree</option>
+                <option value="">B.Tech</option>
+                <option value="">MCA</option>
+                <option value="">BSC</option>
+                <option value="">BCA</option>
+            </select>
+
+        </label>
+
+        <label for="">Search :</label>
+        <input type="search" list="suggestions">
+
+        <datalist id="suggestions">
+                <option value="B.Tech">B.Tech</option>
+                <option value="MCA">MCA</option>
+                <option value="BSC">BSC</option>
+                <option value="BCA">BCA</option>
+        </datalist>
+        <br><br>
+        <label for="">Address: </label>
+        <textarea rows="10" cols="50"></textarea>
+        <br><br>
+        <label for="">Upload your cv :</label>
+        <input type="file">
+        <br><br>
+        <label for="">Select Color :</label>
+        <input type="color">
+        <br><br>
+        <label for="">Select price Range :</label>
+        <input type="range">
+        <br><br>
+        <input type="month"> <input type="week"> <input type="datetime-local">
+        <br>
+
+        <input type="url">
+        <br>
+        <input type="tel">
+        <br>
+        <input type="button" value="my button">
+        <input type="submit">
+        <br>
+        <input type="reset">
+        <br>
+        <input type="image" src="./roadimg.jpg" width="300px">
+        <br>
+        <input type="hidden">
+        
+        <!-- <button>Submit</button> -->
+        </fieldset>
+    </form>
+</body>
+</html>
